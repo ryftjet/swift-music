@@ -4,7 +4,7 @@
  Pitch classes are the fundamental building blocks of music, representing
  the twelve chromatic notes independent of octave.
  */
-public enum PitchClass: Int, CaseIterable, Sendable {
+public enum PitchClass: Int, CaseIterable, Sendable, Codable {
     case c = 0
     case cSharp = 1
     case d = 2

@@ -4,7 +4,7 @@
  A note combines a pitch class with an octave number to define
  an absolute pitch in the musical spectrum.
  */
-public struct Note: Sendable {
+public struct Note: Sendable, Codable {
     /// The pitch class of the note
     public let pitchClass: PitchClass
 
